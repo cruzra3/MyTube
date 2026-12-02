@@ -1,8 +1,0 @@
-[server]
-headless = true
-
-[global]
-showEmailPrompt = false
-
-[browser]
-gatherUsageStats = false

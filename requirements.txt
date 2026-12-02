@@ -1,5 +1,5 @@
 # BLOQUE 1 — Interfaz web y estado de sesión.
-streamlit>=1.55,<2.0
+streamlit==1.51.0
 
 # BLOQUE 2 — Extracción de fotogramas y miniaturas automáticas.
 imageio-ffmpeg>=0.6,<1.0

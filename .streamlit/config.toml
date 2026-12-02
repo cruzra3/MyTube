@@ -17,9 +17,12 @@ font = "sans serif"
 # mayores se requiere modificar ambas configuraciones.
 # ============================================================================
 [server]
+headless = true
+showEmailPrompt = false
+port = 8501
+address = "0.0.0.0"
 enableStaticServing = true
 maxUploadSize = 1024
-headless = false
 
 [browser]
 gatherUsageStats = false
