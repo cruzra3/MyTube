@@ -1,0 +1,25 @@
+# ============================================================================
+# BLOQUE 1 — STREAMLIT: APARIENCIA Y ARCHIVOS ESTÁTICOS
+# Se habilitan las miniaturas JPG bajo /app/static/; los videos MP4 residen
+# en data/videos/ y se entregan mediante el reproductor nativo de Streamlit.
+# ============================================================================
+[theme]
+base = "dark"
+primaryColor = "#FF575C"
+backgroundColor = "#30475E"
+secondaryBackgroundColor = "#24384B"
+textColor = "#F7FAFC"
+font = "sans serif"
+
+# ============================================================================
+# BLOQUE 2 — SERVIDOR, CARGA MÁXIMA Y ESTADÍSTICAS
+# El límite de 1024 MB coincide con la validación del backend; para tamaños
+# mayores se requiere modificar ambas configuraciones.
+# ============================================================================
+[server]
+enableStaticServing = true
+maxUploadSize = 1024
+headless = false
+
+[browser]
+gatherUsageStats = false

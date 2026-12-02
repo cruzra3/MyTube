@@ -1,0 +1,18 @@
+# BLOQUE 1 — Datos privados y videos del usuario.
+.env
+.streamlit/secrets.toml
+data/*.sqlite3*
+data/videos/*
+data/.trash/*
+static/thumbs/*
+
+# BLOQUE 2 — Archivos generados por Python y pruebas.
+__pycache__/
+.pytest_cache/
+.venv/
+*.pyc
+
+# BLOQUE 3 — Conservar carpetas vacías en Git.
+!data/videos/.gitkeep
+!data/.trash/.gitkeep
+!static/thumbs/.gitkeep
